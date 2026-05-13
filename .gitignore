@@ -1,0 +1,23 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated Output Files
+# (Ignores the generated PPTs so you don't upload binaries every time you test)
+*.pptx
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# IDE and Editor Folders
+.vscode/
+
+# Log Files
+*.log
